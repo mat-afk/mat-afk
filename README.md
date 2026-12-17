@@ -21,33 +21,6 @@ Esse interesse anda junto com meu gosto por matemática: álgebra, estruturas ab
 - **Construir para aprender.** Um projeto feito do zero ensina mais do que dez tutoriais.
 - **Fazer junto.** Gosto de trocar ideias, aprender com outras pessoas e construir coisas em equipe.
 
-## 🔨 Já construí
-
-**Por curiosidade, do zero**
-
-- [Biblioteca de gráficos em C](https://github.com/mat-afk/matplotc) — Inspirada no matplotlib e construída sobre raylib.
-- [Sistema de build em Bash](https://github.com/mat-afk/cbuild) — Uma pequena tentativa de reinventar o `make`.
-- [Biblioteca de álgebra linear em Python](https://github.com/mat-afk/linear-algebra) — Implementação de estruturas algébricas abstratas, explorando espaços vetoriais e corpos finitos.
-- [UTF-8 Decoder](https://github.com/mat-afk/urf8-decoder) — Decodificador UTF-8 implementado em Assembly x86-64.
-
-**Jogos e aplicações**
-
-- [Tales of a Mystic Land](https://github.com/talesofamysticland/tales-of-a-mystic-land) — RPG 2D desenvolvido com Java e JavaFX.
-- [Swellow](https://github.com/mat-afk/swellow-app) — Aplicação de chat em tempo real com MERN e Socket.IO.
-- [Polls API](https://github.com/mat-afk/polls-api) — API de votação em tempo real com Node.js e TypeScript.
-
-**Em equipe**
-
-- [Vizo](https://github.com/astikos-pds/vizo) — Plataforma colaborativa para reporte e mapeamento de problemas urbanos.
-- [Backpack](https://github.com/team-backpack/backpack-server) — Rede social desenvolvida com frontend em React e backend em Flask.
-
-## 🌱 Explorando atualmente
-
-- Contribuições para projetos open source, especialmente Debian.
-- Sistemas Linux, ferramentas de desenvolvimento e infraestrutura.
-- Fundamentos matemáticos da computação.
-- Novas linguagens, paradigmas e formas de construir software.
-
 ## 🧰 Ferramentas
 
 **Linguagens**
@@ -95,6 +68,33 @@ Esse interesse anda junto com meu gosto por matemática: álgebra, estruturas ab
 
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+## 🔨 Já construí
+
+**Por curiosidade, do zero**
+
+- [Biblioteca de gráficos em C](https://github.com/mat-afk/matplotc) — Inspirada no matplotlib e construída sobre raylib.
+- [Sistema de build em Bash](https://github.com/mat-afk/cbuild) — Uma pequena tentativa de reinventar o `make`.
+- [Biblioteca de álgebra linear em Python](https://github.com/mat-afk/linear-algebra) — Implementação de estruturas algébricas abstratas, explorando espaços vetoriais e corpos finitos.
+- [UTF-8 Decoder](https://github.com/mat-afk/urf8-decoder) — Decodificador UTF-8 implementado em Assembly x86-64.
+
+**Jogos e aplicações**
+
+- [Tales of a Mystic Land](https://github.com/talesofamysticland/tales-of-a-mystic-land) — RPG 2D desenvolvido com Java e JavaFX.
+- [Swellow](https://github.com/mat-afk/swellow-app) — Aplicação de chat em tempo real com MERN e Socket.IO.
+- [Polls API](https://github.com/mat-afk/polls-api) — API de votação em tempo real com Node.js e TypeScript.
+
+**Em equipe**
+
+- [Vizo](https://github.com/astikos-pds/vizo) — Plataforma colaborativa para reporte e mapeamento de problemas urbanos.
+- [Backpack](https://github.com/team-backpack/backpack-server) — Rede social desenvolvida com frontend em React e backend em Flask.
+
+## 🌱 Explorando atualmente
+
+- Contribuições para projetos open source, especialmente Debian.
+- Sistemas Linux, ferramentas de desenvolvimento e infraestrutura.
+- Fundamentos matemáticos da computação.
+- Novas linguagens, paradigmas e formas de construir software.
 
 ## 📬 Contato
 
